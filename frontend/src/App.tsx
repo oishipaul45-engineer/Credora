@@ -5,7 +5,7 @@ import ResumeUpload from "./ResumeUpload";
 import JobMatching from "./JobMatching";
 import "./App.css";
 
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API = import.meta.env.VITE_API_URL || "https://credora-backend-1ejs.onrender.com";
 
 interface Profile {
   id: number;
@@ -765,7 +765,7 @@ function App() {
                   autoComplete={
                     authMode === "login" ? "current-password" : "new-password"
                   }
-                  minLength={6}
+                  minLength={8}
                   required
                 />
               </label>
